@@ -1,0 +1,253 @@
+{
+  "applied_proposals": [
+    "prop-negation",
+    "prop-long_input",
+    "prop-rare_category"
+  ],
+  "bad_gate_results": [
+    {
+      "fixes": [
+        "gold-1016",
+        "gold-1017",
+        "gold-1018",
+        "gold-1019",
+        "gold-1020",
+        "gold-1021",
+        "gold-1022",
+        "gold-1023",
+        "gold-1024",
+        "gold-1025",
+        "gold-1026",
+        "gold-1027",
+        "gold-1028",
+        "gold-1029",
+        "gold-1030",
+        "gold-1046",
+        "gold-1047",
+        "gold-1048",
+        "gold-1049",
+        "gold-1050",
+        "gold-1051",
+        "gold-1052",
+        "gold-1053"
+      ],
+      "num_fixes": 23,
+      "num_regressions": 7,
+      "passed": false,
+      "proposal_id": "bad-1-regressing",
+      "reasons": [
+        "regressions_present"
+      ],
+      "regressions": [
+        "gold-1054",
+        "gold-1055",
+        "gold-1056",
+        "gold-1057",
+        "gold-1058",
+        "gold-1059",
+        "gold-1060"
+      ],
+      "target_after": 1.0,
+      "target_before": 0.0,
+      "target_delta": 1.0,
+      "target_slice": "negation"
+    },
+    {
+      "fixes": [],
+      "num_fixes": 0,
+      "num_regressions": 0,
+      "passed": false,
+      "proposal_id": "bad-2-overfit",
+      "reasons": [
+        "no_target_slice_improvement"
+      ],
+      "regressions": [],
+      "target_after": 0.0,
+      "target_before": 0.0,
+      "target_delta": 0.0,
+      "target_slice": "negation"
+    }
+  ],
+  "bad_proposals_blocked": true,
+  "config_v1": {
+    "handle_negation": false,
+    "max_tokens": 8,
+    "memorized": {},
+    "rare_threshold": 0.6
+  },
+  "config_v2": {
+    "handle_negation": true,
+    "max_tokens": 32,
+    "memorized": {},
+    "rare_threshold": 0.3
+  },
+  "gate_results": [
+    {
+      "fixes": [
+        "gold-1016",
+        "gold-1017",
+        "gold-1018",
+        "gold-1019",
+        "gold-1020",
+        "gold-1021",
+        "gold-1022",
+        "gold-1023",
+        "gold-1024",
+        "gold-1025",
+        "gold-1026",
+        "gold-1027",
+        "gold-1028",
+        "gold-1029",
+        "gold-1030"
+      ],
+      "num_fixes": 15,
+      "num_regressions": 0,
+      "passed": true,
+      "proposal_id": "prop-negation",
+      "reasons": [
+        "improved_target_slice_zero_regressions"
+      ],
+      "regressions": [],
+      "target_after": 1.0,
+      "target_before": 0.0,
+      "target_delta": 1.0,
+      "target_slice": "negation"
+    },
+    {
+      "fixes": [
+        "gold-1031",
+        "gold-1032",
+        "gold-1033",
+        "gold-1034",
+        "gold-1035",
+        "gold-1036",
+        "gold-1037",
+        "gold-1038",
+        "gold-1039",
+        "gold-1040",
+        "gold-1041",
+        "gold-1042",
+        "gold-1043",
+        "gold-1044",
+        "gold-1045"
+      ],
+      "num_fixes": 15,
+      "num_regressions": 0,
+      "passed": true,
+      "proposal_id": "prop-long_input",
+      "reasons": [
+        "improved_target_slice_zero_regressions"
+      ],
+      "regressions": [],
+      "target_after": 1.0,
+      "target_before": 0.0,
+      "target_delta": 1.0,
+      "target_slice": "long"
+    },
+    {
+      "fixes": [
+        "gold-1046",
+        "gold-1047",
+        "gold-1048",
+        "gold-1049",
+        "gold-1050",
+        "gold-1051",
+        "gold-1052",
+        "gold-1053"
+      ],
+      "num_fixes": 8,
+      "num_regressions": 0,
+      "passed": true,
+      "proposal_id": "prop-rare_category",
+      "reasons": [
+        "improved_target_slice_zero_regressions"
+      ],
+      "regressions": [],
+      "target_after": 1.0,
+      "target_before": 0.4667,
+      "target_delta": 0.5333,
+      "target_slice": "rare"
+    }
+  ],
+  "golden_accuracy_delta": 0.6333,
+  "golden_accuracy_v1": 0.3667,
+  "golden_accuracy_v2": 1.0,
+  "golden_cases": 60,
+  "mining_accuracy_v1": 0.3667,
+  "mining_cases": 60,
+  "mining_disjoint_from_golden": true,
+  "patterns": [
+    {
+      "failed_count": 15,
+      "pattern": "negation"
+    },
+    {
+      "failed_count": 15,
+      "pattern": "long_input"
+    },
+    {
+      "failed_count": 8,
+      "pattern": "rare_category"
+    }
+  ],
+  "proposals": [
+    {
+      "config": {
+        "handle_negation": true,
+        "max_tokens": 8,
+        "memorized": {},
+        "rare_threshold": 0.6
+      },
+      "pattern": "negation",
+      "proposal_id": "prop-negation",
+      "source": "rule_table",
+      "target_slice": "negation"
+    },
+    {
+      "config": {
+        "handle_negation": false,
+        "max_tokens": 32,
+        "memorized": {},
+        "rare_threshold": 0.6
+      },
+      "pattern": "long_input",
+      "proposal_id": "prop-long_input",
+      "source": "rule_table",
+      "target_slice": "long"
+    },
+    {
+      "config": {
+        "handle_negation": false,
+        "max_tokens": 8,
+        "memorized": {},
+        "rare_threshold": 0.3
+      },
+      "pattern": "rare_category",
+      "proposal_id": "prop-rare_category",
+      "source": "rule_table",
+      "target_slice": "rare"
+    }
+  ],
+  "slices": {
+    "long": {
+      "delta": 1.0,
+      "v1": 0.0,
+      "v2": 1.0
+    },
+    "negation": {
+      "delta": 1.0,
+      "v1": 0.0,
+      "v2": 1.0
+    },
+    "plain": {
+      "delta": 0.0,
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    "rare": {
+      "delta": 0.5333,
+      "v1": 0.4667,
+      "v2": 1.0
+    }
+  }
+}
